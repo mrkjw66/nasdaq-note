@@ -1,1 +1,65 @@
-{"items": {"ADBE": {"date": "2026-12-09", "epsEst": 6.33, "move": 11, "revEst": 6.83, "revNote": "회사 매출 전망 68.0억~68.5억 달러, 조정 EPS 6.30~6.35달러", "src": "TradingKey(Yahoo Finance 컨센서스·옵션), Admirals(회사 전망)", "time": "AMC", "watch": "12/1 취임한 새 CEO의 첫 2027회계연도 전망과 AI 매출(AI 우선 ARR) 성장, AI 대체 걱정 속 연간 반복매출(ARR)"}, "AVGO": {"date": "2026-12-09", "epsEst": 3.83, "move": 10.06, "revEst": 34.88, "revNote": "회사 매출 전망 약 348억 달러", "src": "TipRanks, Admirals(Earnings Whispers), Broadcom IR", "time": "AMC", "watch": "AI 매출과 2027년 AI 매출 1,150억 달러 전망 유지 여부, 구글 TPU 주문 축소·OpenAI 매출 정체 보도에 대한 회사 설명"}, "COST": {"date": "2026-12-10", "epsEst": 4.91, "move": 4.3, "revEst": 74.35, "revNote": null, "src": "TipRanks, TradingKey(옵션)", "time": "AMC", "watch": "유가·환율 제외 기존점 매출과 회비 성장 둔화(회비 인상 효과 소진), 관세 환급 같은 일회성 이익 제외 여부"}, "MU": {"date": "2026-12-17", "epsEst": 38.26, "move": null, "revEst": 61.75, "revNote": null, "src": "TipRanks", "time": "AMC", "watch": "메모리 공급 과잉 걱정(BNP 하향) 속 다음 분기 전망과 낸드·HBM 가격 흐름"}, "NKE": {"date": "2026-12-17", "epsEst": 0.34, "move": null, "revEst": 11.12, "revNote": "회사는 일정 효과로 매출 약 4%p 감소 예고", "src": "NIKE IR(날짜), IG(Zacks 컨센서스)", "time": "AMC", "watch": "매출 약 111억 달러 달성 여부와 총이익률, 중화권 감소세가 멈추는지"}, "ORCL": {"date": "2026-12-14", "epsEst": 1.93, "move": null, "revEst": 21.75, "revNote": "회사 매출 성장 전망 30~34%(약 209억~215억 달러), 조정 EPS 1.85~1.93달러", "src": "El Fondo(컨센서스), Oracle IR(날짜), ifyouspent(회사 전망)", "time": "AMC", "watch": "OpenAI 매출 정체 보도 뒤 3,000억 달러 계약 전망, 클라우드 성장과 RPO, 투자비·부채"}, "SNPS": {"date": "2026-12-08", "epsEst": 4.12, "move": null, "revEst": 2.56, "revNote": "회사 매출 전망 25.3~25.8억 달러", "src": "Finviz(컨센서스), Synopsys(날짜)", "time": "AMC", "watch": "EDA 두 자릿수 성장 약속 달성과 4분기 연속 줄어든 수주잔고 반등, 시장 예상보다 높은 2027회계연도 전망 유지 여부"}}, "updatedAt": "2026-12-09T07:40:00+09:00"}
+{
+  "items": {
+    "ADBE": {
+      "date": "2026-12-09",
+      "epsEst": 6.33,
+      "move": 11,
+      "revEst": 6.83,
+      "revNote": "회사 매출 전망 68.0억~68.5억 달러, 조정 EPS 6.30~6.35달러",
+      "src": "TradingKey(Yahoo Finance 컨센서스·옵션), Admirals(회사 전망)",
+      "time": "AMC",
+      "watch": "12/1 취임한 새 CEO의 첫 2027회계연도 전망과 AI 매출(AI 우선 ARR) 성장, AI 대체 걱정 속 연간 반복매출(ARR)"
+    },
+    "AVGO": {
+      "date": "2026-12-09",
+      "epsEst": 3.83,
+      "move": 10.06,
+      "revEst": 34.88,
+      "revNote": "회사 매출 전망 약 348억 달러",
+      "src": "TipRanks, Admirals(Earnings Whispers), Broadcom IR",
+      "time": "AMC",
+      "watch": "AI 매출과 2027년 AI 매출 1,150억 달러 전망 유지 여부, 구글 TPU 주문 축소·OpenAI 매출 정체 보도에 대한 회사 설명"
+    },
+    "COST": {
+      "date": "2026-12-10",
+      "epsEst": 4.91,
+      "move": 4.3,
+      "revEst": 74.35,
+      "revNote": null,
+      "src": "TipRanks, TradingKey(옵션), El Fondo(IR 일정)",
+      "time": "AMC",
+      "watch": "유가·환율 제외 기존점 매출과 회비 성장 둔화(회비 인상 효과 소진), 관세 환급 같은 일회성 이익 제외 여부"
+    },
+    "MU": {
+      "date": "2026-12-17",
+      "epsEst": 38.26,
+      "move": null,
+      "revEst": 61.75,
+      "revNote": null,
+      "src": "TipRanks",
+      "time": "AMC",
+      "watch": "메모리 공급 과잉 걱정(BNP 하향) 속 다음 분기 전망과 낸드·HBM 가격 흐름"
+    },
+    "NKE": {
+      "date": "2026-12-17",
+      "epsEst": 0.34,
+      "move": null,
+      "revEst": 11.12,
+      "revNote": "회사는 일정 효과로 매출 약 4%p 감소 예고",
+      "src": "NIKE IR(날짜), IG(Zacks 컨센서스)",
+      "time": "AMC",
+      "watch": "매출 약 111억 달러 달성 여부와 총이익률, 중화권 감소세가 멈추는지"
+    },
+    "ORCL": {
+      "date": "2026-12-14",
+      "epsEst": 1.93,
+      "move": null,
+      "revEst": 21.75,
+      "revNote": "회사 매출 성장 전망 30~34%(약 209억~215억 달러), 조정 EPS 1.85~1.93달러",
+      "src": "El Fondo(컨센서스), Oracle IR(날짜), ifyouspent(회사 전망)",
+      "time": "AMC",
+      "watch": "OpenAI 매출 정체 보도 뒤 3,000억 달러 계약 전망, 클라우드 성장과 RPO, 투자비·부채"
+    }
+  },
+  "updatedAt": "2026-12-10T07:45:00+09:00"
+}

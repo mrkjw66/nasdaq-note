@@ -1,1 +1,215 @@
-{"items": [{"consensus": "0.25%p 인상(3.75~4.00% → 4.00~4.25%) 예상, 선물 기준 확률 92~97%, 로이터 조사(12/2) 경제학자 93명 전원 인상 예상", "date": "2026-12-09", "effect": "금리 결정과 내년 전망에 따라 시장 전체가 크게 움직일 수 있어요. 성장주와 은행주가 특히 민감해요.", "importance": 3, "kind": "fed", "kst": "12월 10일(목) 오전 4:00", "kstISO": "2026-12-10T04:00:00+09:00", "name": "FOMC 금리 결정", "previous": "기준금리 3.75~4.00%", "result": null, "src": "Federal Reserve, Infinitus Wealth(로이터 조사·선물)", "tickers": ["TLT", "QQQ", "JPM", "BAC", "NVDA", "PLTR", "GLD", "MSFT", "META"], "timeET": "14:00", "what": "연준이 기준금리를 정하고, 30분 뒤 의장 기자회견이 있어요."}, {"consensus": "전월 대비 보합~−0.1%, 전년 대비 약 3.7%, 근원 +0.2%(전년 대비 2.9%) / Continuum 예상: 전년 대비 3.9%, 근원 전월 대비 +0.3%", "date": "2026-12-10", "effect": "물가가 예상보다 높으면 금리 부담으로 성장주가 흔들릴 수 있어요.", "importance": 3, "kind": "cpi", "kst": "12월 10일(목) 오후 10:30", "kstISO": "2026-12-10T22:30:00+09:00", "name": "소비자물가 CPI (11월)", "previous": "10월 전월 대비 +0.4%, 근원 +0.3%", "result": null, "src": "BLS (fedratecalc.com 일정표), Infinitus Wealth, Continuum Economics", "tickers": ["TLT", "QQQ", "JPM", "BAC", "NVDA", "PLTR", "GLD"], "timeET": "08:30", "what": "금리 결정 다음 날 나오는 물가 지표예요."}, {"consensus": null, "date": "2026-12-15", "effect": "CPI와 같은 방향으로 금리 기대에 영향을 줘요.", "importance": 2, "kind": "cpi", "kst": "12월 15일(화) 오후 10:30", "kstISO": "2026-12-15T22:30:00+09:00", "name": "생산자물가 PPI (11월)", "previous": null, "result": null, "src": "BLS (fedratecalc.com 일정표)", "tickers": ["TLT", "QQQ", "JPM", "BAC", "GLD"], "timeET": "08:30", "what": "기업이 받는 가격이에요. 금리 결정 뒤 나오는 물가 지표예요."}, {"consensus": null, "date": "2026-12-16", "effect": "소비가 강하면 소비 관련주에 좋은 신호지만, 금리 인상 부담이 커질 수 있어요.", "importance": 2, "kind": "consumer", "kst": "12월 16일(수) 오후 10:30", "kstISO": "2026-12-16T22:30:00+09:00", "name": "소매판매 (11월)", "previous": null, "result": null, "src": "Census (fedratecalc.com 일정표)", "tickers": ["AMZN", "COST", "WMT", "HD", "AAPL", "NKE"], "timeET": "08:30", "what": "블랙프라이데이가 들어간 달의 미국 소비 지표예요."}, {"consensus": null, "date": "2026-12-23", "effect": "물가가 예상보다 높으면 금리 부담이 커져 성장주와 채권이 약해지기 쉬워요.", "importance": 2, "kind": "cpi", "kst": "12월 23일(수) 오후 10:30", "kstISO": "2026-12-23T22:30:00+09:00", "name": "PCE 물가·개인소득 (11월)", "previous": null, "result": null, "src": "Admirals·fedratecalc.com", "tickers": ["TLT", "QQQ", "JPM", "BAC", "GLD"], "timeET": "08:30", "what": "연준이 가장 중시하는 물가 지표의 11월 수치예요."}, {"consensus": null, "date": "2026-12-30", "effect": "추가 인상이나 인하에 대한 위원들의 생각이 드러나 금리 기대와 성장주·채권 가격이 움직일 수 있어요.", "importance": 2, "kind": "fed", "kst": "12월 31일(목) 오전 4:00", "kstISO": "2026-12-31T04:00:00+09:00", "name": "FOMC 의사록 (12월 회의)", "previous": null, "result": null, "src": "Federal Reserve", "tickers": ["TLT", "QQQ", "JPM", "BAC", "GLD"], "timeET": "14:00", "what": "12월 8~9일 금리 회의에서 위원들이 나눈 논의를 담은 기록이에요."}, {"consensus": null, "date": "2027-01-08", "effect": "고용이 예상보다 강하면 추가 금리 인상 걱정이 커져 성장주와 채권이 약해지기 쉽고, 약하면 반대 흐름이 나타나곤 해요.", "importance": 3, "kind": "jobs", "kst": "1월 8일(금) 오후 10:30", "kstISO": "2027-01-08T22:30:00+09:00", "name": "고용 보고서 (12월)", "previous": null, "result": null, "src": "BLS", "tickers": ["TLT", "QQQ", "JPM", "BAC", "NVDA", "PLTR", "GLD"], "timeET": "08:30", "what": "2026년 마지막 달의 일자리와 실업률을 보여주는 지표예요."}, {"consensus": null, "date": "2027-01-13", "effect": "물가가 예상보다 높으면 금리 부담이 커져 성장주와 채권이 약해지기 쉽고, 낮으면 반대 흐름이 나타나곤 해요.", "importance": 3, "kind": "cpi", "kst": "1월 13일(수) 오후 10:30", "kstISO": "2027-01-13T22:30:00+09:00", "name": "소비자물가 CPI (12월)", "previous": null, "result": null, "src": "BLS", "tickers": ["TLT", "QQQ", "JPM", "BAC", "NVDA", "PLTR", "GLD"], "timeET": "08:30", "what": "2026년 12월 미국 소비자물가 지표예요."}, {"consensus": null, "date": "2027-01-14", "effect": "CPI와 같은 방향으로 금리 기대에 영향을 줘요.", "importance": 2, "kind": "cpi", "kst": "1월 14일(목) 오후 10:30", "kstISO": "2027-01-14T22:30:00+09:00", "name": "생산자물가 PPI (12월)", "previous": null, "result": null, "src": "BLS", "tickers": ["TLT", "QQQ", "JPM", "BAC", "GLD"], "timeET": "08:30", "what": "기업이 받는 가격을 보여주는 12월 물가 지표예요."}], "note": "일정은 미국 시간 기준 공식 발표 일정이에요. 기관 사정으로 바뀔 수 있어요.", "updatedAt": "2026-12-09T07:40:00+09:00"}
+{
+  "items": [
+    {
+      "consensus": "0.25%p 인상(3.75~4.00% → 4.00~4.25%) 예상, 선물 기준 확률 92~97%, 로이터 조사(12/2) 경제학자 93명 전원 인상 예상",
+      "date": "2026-12-09",
+      "effect": "금리 결정과 내년 전망에 따라 시장 전체가 크게 움직일 수 있어요. 성장주와 은행주가 특히 민감해요.",
+      "importance": 3,
+      "kind": "fed",
+      "kst": "12월 10일(목) 오전 4:00",
+      "kstISO": "2026-12-10T04:00:00+09:00",
+      "name": "FOMC 금리 결정",
+      "previous": "기준금리 3.75~4.00%",
+      "result": "예상대로 0.25%p 인상(4.00~4.25%, 만장일치)했고 점도표는 내년 두 번 추가 인상을 가리켰어요. 그날 S&P 500 +0.01%, 나스닥 +0.16%로 보합 마감했어요.",
+      "src": "Federal Reserve, Fortune, The Motley Fool",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "NVDA",
+        "PLTR",
+        "GLD",
+        "MSFT",
+        "META"
+      ],
+      "timeET": "14:00",
+      "what": "연준이 기준금리를 정하고, 30분 뒤 의장 기자회견이 있어요."
+    },
+    {
+      "consensus": "전월 대비 −0.1~0.0%, 전년 대비 3.7%(다우존스 조사), 근원 전월 대비 +0.2~0.3%, 전년 대비 2.9%",
+      "date": "2026-12-10",
+      "effect": "물가가 예상보다 높으면 금리 부담으로 성장주가 흔들릴 수 있어요.",
+      "importance": 3,
+      "kind": "cpi",
+      "kst": "12월 10일(목) 오후 10:30",
+      "kstISO": "2026-12-10T22:30:00+09:00",
+      "name": "소비자물가 CPI (11월)",
+      "previous": "10월 전월 대비 +0.4%, 근원 +0.3% (전년 대비는 2025년 셧다운으로 미발표, 9월은 3.7%)",
+      "result": null,
+      "src": "BLS (fedratecalc.com 일정표), Admirals(다우존스·RBC 조사)",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "NVDA",
+        "PLTR",
+        "GLD"
+      ],
+      "timeET": "08:30",
+      "what": "금리 결정 다음 날 나오는 물가 지표예요."
+    },
+    {
+      "consensus": null,
+      "date": "2026-12-15",
+      "effect": "CPI와 같은 방향으로 금리 기대에 영향을 줘요.",
+      "importance": 2,
+      "kind": "cpi",
+      "kst": "12월 15일(화) 오후 10:30",
+      "kstISO": "2026-12-15T22:30:00+09:00",
+      "name": "생산자물가 PPI (11월)",
+      "previous": null,
+      "result": null,
+      "src": "BLS (fedratecalc.com 일정표)",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "GLD"
+      ],
+      "timeET": "08:30",
+      "what": "기업이 받는 가격이에요. 금리 결정 뒤 나오는 물가 지표예요."
+    },
+    {
+      "consensus": null,
+      "date": "2026-12-16",
+      "effect": "소비가 강하면 소비 관련주에 좋은 신호지만, 금리 인상 부담이 커질 수 있어요.",
+      "importance": 2,
+      "kind": "consumer",
+      "kst": "12월 16일(수) 오후 10:30",
+      "kstISO": "2026-12-16T22:30:00+09:00",
+      "name": "소매판매 (11월)",
+      "previous": null,
+      "result": null,
+      "src": "Census (fedratecalc.com 일정표)",
+      "tickers": [
+        "AMZN",
+        "COST",
+        "WMT",
+        "HD",
+        "AAPL",
+        "NKE"
+      ],
+      "timeET": "08:30",
+      "what": "블랙프라이데이가 들어간 달의 미국 소비 지표예요."
+    },
+    {
+      "consensus": null,
+      "date": "2026-12-23",
+      "effect": "물가가 예상보다 높으면 금리 부담이 커져 성장주와 채권이 약해지기 쉬워요.",
+      "importance": 2,
+      "kind": "cpi",
+      "kst": "12월 23일(수) 오후 10:30",
+      "kstISO": "2026-12-23T22:30:00+09:00",
+      "name": "PCE 물가·개인소득 (11월)",
+      "previous": null,
+      "result": null,
+      "src": "Admirals·fedratecalc.com",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "GLD"
+      ],
+      "timeET": "08:30",
+      "what": "연준이 가장 중시하는 물가 지표의 11월 수치예요."
+    },
+    {
+      "consensus": null,
+      "date": "2026-12-30",
+      "effect": "추가 인상이나 인하에 대한 위원들의 생각이 드러나 금리 기대와 성장주·채권 가격이 움직일 수 있어요.",
+      "importance": 2,
+      "kind": "fed",
+      "kst": "12월 31일(목) 오전 4:00",
+      "kstISO": "2026-12-31T04:00:00+09:00",
+      "name": "FOMC 의사록 (12월 회의)",
+      "previous": null,
+      "result": null,
+      "src": "Federal Reserve",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "GLD"
+      ],
+      "timeET": "14:00",
+      "what": "12월 8~9일 금리 회의에서 위원들이 나눈 논의를 담은 기록이에요."
+    },
+    {
+      "consensus": null,
+      "date": "2027-01-08",
+      "effect": "고용이 예상보다 강하면 추가 금리 인상 걱정이 커져 성장주와 채권이 약해지기 쉽고, 약하면 반대 흐름이 나타나곤 해요.",
+      "importance": 3,
+      "kind": "jobs",
+      "kst": "1월 8일(금) 오후 10:30",
+      "kstISO": "2027-01-08T22:30:00+09:00",
+      "name": "고용 보고서 (12월)",
+      "previous": null,
+      "result": null,
+      "src": "BLS",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "NVDA",
+        "PLTR",
+        "GLD"
+      ],
+      "timeET": "08:30",
+      "what": "2026년 마지막 달의 일자리와 실업률을 보여주는 지표예요."
+    },
+    {
+      "consensus": null,
+      "date": "2027-01-13",
+      "effect": "물가가 예상보다 높으면 금리 부담이 커져 성장주와 채권이 약해지기 쉽고, 낮으면 반대 흐름이 나타나곤 해요.",
+      "importance": 3,
+      "kind": "cpi",
+      "kst": "1월 13일(수) 오후 10:30",
+      "kstISO": "2027-01-13T22:30:00+09:00",
+      "name": "소비자물가 CPI (12월)",
+      "previous": null,
+      "result": null,
+      "src": "BLS",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "NVDA",
+        "PLTR",
+        "GLD"
+      ],
+      "timeET": "08:30",
+      "what": "2026년 12월 미국 소비자물가 지표예요."
+    },
+    {
+      "consensus": null,
+      "date": "2027-01-14",
+      "effect": "CPI와 같은 방향으로 금리 기대에 영향을 줘요.",
+      "importance": 2,
+      "kind": "cpi",
+      "kst": "1월 14일(목) 오후 10:30",
+      "kstISO": "2027-01-14T22:30:00+09:00",
+      "name": "생산자물가 PPI (12월)",
+      "previous": null,
+      "result": null,
+      "src": "BLS",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "JPM",
+        "BAC",
+        "GLD"
+      ],
+      "timeET": "08:30",
+      "what": "기업이 받는 가격을 보여주는 12월 물가 지표예요."
+    }
+  ],
+  "note": "일정은 미국 시간 기준 공식 발표 일정이에요. 기관 사정으로 바뀔 수 있어요.",
+  "updatedAt": "2026-12-10T07:45:00+09:00"
+}
