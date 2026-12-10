@@ -1,9 +1,9 @@
 {
   "asOf": "2026-12-09",
   "fx": {
-    "date": "2026-12-09",
-    "src": "betanews.net/뉴시스 (12/9 서울외환시장 주간 종가)",
-    "usdkrw": 1319.9
+    "date": "2026-12-10",
+    "src": "businesskorea.co.kr (12/10 오전 10시경)",
+    "usdkrw": 1316.9
   },
   "idx": [
     {
@@ -77,14 +77,14 @@
       "src": "usmarketstoday.com (Dec 8 4:00 PM close) / kr.investing.com 미국주식 (12/8 장마감 05:59:59 KST)"
     },
     "AMAT": {
-      "chg1d": 1.38,
-      "chg5d": -8.44,
-      "close": 316.38,
-      "date": "2026-12-08",
+      "chg1d": 3.03,
+      "chg5d": -1.59,
+      "close": 325.97,
+      "date": "2026-12-09",
       "earningsTime": null,
-      "marketCap": 251.1,
+      "marketCap": 258.7,
       "nextEarnings": "2027-02-11",
-      "src": "usmarketstoday.com (Dec 8 4:00 PM close) / kr.investing.com 미국주식 (12/8 장마감 05:59:59 KST)"
+      "src": "tradingkey.com (Closed up 3.03% on Dec 9) × 12/8 종가"
     },
     "AMD": {
       "chg1d": 4.51,
@@ -147,14 +147,14 @@
       "src": "seoul.co.kr 서울데이터랩 12/9 마감 등락률 × 12/8 종가"
     },
     "BTC": {
-      "chg1d": -0.34,
-      "chg5d": null,
-      "close": 47351,
-      "date": "2026-12-08",
+      "chg1d": 6.55,
+      "chg5d": 11.18,
+      "close": 50428.6,
+      "date": "2026-12-09",
       "earningsTime": null,
-      "marketCap": 952.7,
+      "marketCap": 1014.6,
       "nextEarnings": null,
-      "src": "thekorean.today/CoinMarketCap 12/9 09:10 KST (UTC 12/8 마감)"
+      "src": "kucoin.com Crypto Daily Market Report (00:00 UTC 12/10 = UTC 12/9 마감)"
     },
     "COST": {
       "chg1d": -0.99,
@@ -197,14 +197,14 @@
       "src": "seoul.co.kr 서울데이터랩 12/9 마감 등락률 × 12/8 종가"
     },
     "ETH": {
-      "chg1d": -0.99,
-      "chg5d": null,
-      "close": 1429.64,
-      "date": "2026-12-08",
+      "chg1d": 5.68,
+      "chg5d": 6.94,
+      "close": 1510.47,
+      "date": "2026-12-09",
       "earningsTime": null,
-      "marketCap": 174.8,
+      "marketCap": 184.7,
       "nextEarnings": null,
-      "src": "thekorean.today/CoinMarketCap 12/9 09:10 KST (UTC 12/8 마감)"
+      "src": "kucoin.com Crypto Daily Market Report (00:00 UTC 12/10 = UTC 12/9 마감)"
     },
     "GILD": {
       "chg1d": -0.94,
@@ -247,14 +247,14 @@
       "src": "seoul.co.kr 서울데이터랩 12/9 마감 등락률 × 12/8 종가"
     },
     "INTC": {
-      "chg1d": -0.52,
-      "chg5d": -11.5,
-      "close": 55.35,
-      "date": "2026-12-08",
+      "chg1d": 3.97,
+      "chg5d": -4.88,
+      "close": 57.55,
+      "date": "2026-12-09",
       "earningsTime": "AMC",
-      "marketCap": 306.9,
+      "marketCap": 319.1,
       "nextEarnings": "2027-01-28",
-      "src": "fnnews.com 뉴욕증시 마감 (12/8)"
+      "src": "tradingkey.com (Closed up 3.97% on Dec 9) × 12/8 종가"
     },
     "INTU": {
       "chg1d": 3.37,
@@ -387,14 +387,14 @@
       "src": "kr.investing.com 미국주식 (12/8 장마감 05:59:59 KST)"
     },
     "NVDA": {
-      "chg1d": 2.35,
-      "chg5d": -12.4,
-      "close": 132.91,
+      "chg1d": 2.28,
+      "chg5d": -12.46,
+      "close": 132.82,
       "date": "2026-12-09",
       "earningsTime": "AMC",
-      "marketCap": 3755.4,
+      "marketCap": 3752.9,
       "nextEarnings": "2027-02-24",
-      "src": "fnnews.com 뉴욕증시 (12/9 마감)"
+      "src": "seoul.co.kr 서울데이터랩 (12/9 마감, $132.82) / vistapglobal.com"
     },
     "ORCL": {
       "chg1d": 2.24,
@@ -417,14 +417,14 @@
       "src": "seoul.co.kr 서울데이터랩 12/9 마감 등락률 × 12/8 종가"
     },
     "PEP": {
-      "chg1d": -0.4,
-      "chg5d": -2.96,
-      "close": 137.1,
-      "date": "2026-12-08",
+      "chg1d": -0.47,
+      "chg5d": -3.47,
+      "close": 136.46,
+      "date": "2026-12-09",
       "earningsTime": "BMO",
-      "marketCap": 190,
+      "marketCap": 189.1,
       "nextEarnings": "2027-02-10",
-      "src": "kr.investing.com 미국주식 (12/8 장마감 05:59:59 KST)"
+      "src": "github event-first-stock-research #142 (12/10 03:49 UTC, 12/9 종가; BAC·UNH 일치 확인)"
     },
     "PLTR": {
       "chg1d": 2.16,
@@ -437,14 +437,14 @@
       "src": "fnnews.com 뉴욕증시 (12/9 마감)"
     },
     "QQQ": {
-      "chg1d": 0.86,
-      "chg5d": -3.03,
-      "close": 649.69,
-      "date": "2026-12-08",
+      "chg1d": 0.61,
+      "chg5d": -1.89,
+      "close": 653.65,
+      "date": "2026-12-09",
       "earningsTime": null,
       "marketCap": null,
       "nextEarnings": null,
-      "src": "heygotrade.com Stock Market Today (Dec 8 close)"
+      "src": "stocktitan.net Stock Market Today Dec 9 (regular-session close %) × 12/8 종가"
     },
     "SCHD": {
       "chg1d": 0.3,
@@ -467,14 +467,14 @@
       "src": "kr.investing.com SHOP (12/8 장마감)"
     },
     "SMH": {
-      "chg1d": -0.1,
-      "chg5d": -9.47,
-      "close": 422.91,
-      "date": "2026-12-08",
+      "chg1d": 3.04,
+      "chg5d": -4.31,
+      "close": 435.77,
+      "date": "2026-12-09",
       "earningsTime": null,
       "marketCap": null,
       "nextEarnings": null,
-      "src": "stockanalysis.com (At close Dec 8)"
+      "src": "stocktitan.net Stock Market Today Dec 9 (regular-session close %) × 12/8 종가"
     },
     "SNPS": {
       "chg1d": 8.94,
@@ -527,14 +527,14 @@
       "src": "fnnews.com 뉴욕증시 (12/9 마감)"
     },
     "TXN": {
-      "chg1d": 0.68,
-      "chg5d": -6.38,
-      "close": 276.17,
-      "date": "2026-12-08",
+      "chg1d": 3.02,
+      "chg5d": -0.12,
+      "close": 284.51,
+      "date": "2026-12-09",
       "earningsTime": "AMC",
-      "marketCap": 251,
+      "marketCap": 258.6,
       "nextEarnings": "2027-01-26",
-      "src": "kr.investing.com 미국주식 (12/8 장마감 05:59:59 KST)"
+      "src": "tradingkey.com (Closed up 3.02% on Dec 9) × 12/8 종가"
     },
     "UBER": {
       "chg1d": -2.32,
@@ -599,71 +599,71 @@
   },
   "sectors": {
     "경기소비재": {
-      "chg1d": -0.12,
-      "chg5d": -3.48,
+      "chg1d": -0.39,
+      "chg5d": -3.82,
       "etf": "XLY",
-      "ytd": -1.94
+      "ytd": -2.32
     },
     "금융": {
-      "chg1d": 0.21,
-      "chg5d": -0.83,
+      "chg1d": -0.3,
+      "chg5d": -1.75,
       "etf": "XLF",
-      "ytd": 2.65
+      "ytd": 2.34
     },
     "기술": {
-      "chg1d": 1.48,
-      "chg5d": -5.02,
+      "chg1d": 0.81,
+      "chg5d": -1.96,
       "etf": "XLK",
-      "ytd": 8.15
+      "ytd": 9.03
     },
     "부동산": {
-      "chg1d": -0.27,
-      "chg5d": 1.17,
+      "chg1d": 0.31,
+      "chg5d": 0.96,
       "etf": "XLRE",
-      "ytd": 9.47
+      "ytd": 9.81
     },
     "산업재": {
-      "chg1d": -0.08,
-      "chg5d": -1.91,
+      "chg1d": 1.07,
+      "chg5d": -1.34,
       "etf": "XLI",
-      "ytd": 3.71
+      "ytd": 4.82
     },
     "소재": {
-      "chg1d": -1.14,
-      "chg5d": -1.1,
+      "chg1d": 1.25,
+      "chg5d": 0.37,
       "etf": "XLB",
-      "ytd": 11.13
+      "ytd": 12.52
     },
     "에너지": {
-      "chg1d": 0.27,
-      "chg5d": -0.92,
+      "chg1d": 0.24,
+      "chg5d": -1.28,
       "etf": "XLE",
-      "ytd": 35.4
+      "ytd": 35.72
     },
     "유틸리티": {
-      "chg1d": -1,
-      "chg5d": 0.65,
+      "chg1d": -0.01,
+      "chg5d": -1.73,
       "etf": "XLU",
-      "ytd": 0.54
+      "ytd": 0.53
     },
     "커뮤니케이션": {
-      "chg1d": 1.69,
-      "chg5d": 0.79,
+      "chg1d": -0.38,
+      "chg5d": 2.52,
       "etf": "XLC",
-      "ytd": -4.07
+      "ytd": -4.43
     },
     "필수소비재": {
-      "chg1d": -0.51,
-      "chg5d": 2.1,
+      "chg1d": -0.66,
+      "chg5d": -0.36,
       "etf": "XLP",
-      "ytd": 19.25
+      "ytd": 18.46
     },
     "헬스케어": {
-      "chg1d": -0.13,
-      "chg5d": 2.38,
+      "chg1d": -0.71,
+      "chg5d": -0.02,
       "etf": "XLV",
-      "ytd": 20.72
+      "ytd": 19.86
     }
   },
-  "updatedAt": "2026-12-10T07:20:00+09:00"
+  "updatedAt": "2026-12-10T15:20:00+09:00"
 }
